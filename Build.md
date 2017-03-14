@@ -1,0 +1,1 @@
+Build binaries for Win: https://www.appveyor.com/
